@@ -1,1 +1,2 @@
+Pour afficher le diagramme en plus grand, il suffit de faire clique droit dessus et de sélectionner "_Ouvrir l'image dans un nouvel onglet_"
 ![diag uml](https://img15.hostingpics.net/pics/223241diagProjetJava.png)
