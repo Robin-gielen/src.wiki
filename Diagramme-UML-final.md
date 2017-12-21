@@ -1,1 +1,2 @@
+Pour afficher le diagramme en plus grand, il suffit de faire clique droit dessus et de sélectionner "_Ouvrir l'image dans un nouvel onglet_"
 ![](https://img15.hostingpics.net/pics/894744256733981804262089619276362744413o.png)
