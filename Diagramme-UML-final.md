@@ -1,1 +1,1 @@
-<a target="_blank" href="http://www.hostingpics.net" title="Hebergeur d'image"><img src="https://img15.hostingpics.net/pics/703580diagramumlfinal.png" border="0" alt="Hebergeur d'image" /></a>)
+![](https://www.hostingpics.net/viewer.php?id=88482168747470733a2f2f696d6731352e686f7374696e67706963732e6e65742f706963732f3730333538306469616772616d756d6c66696e616c2e706e67.png)
