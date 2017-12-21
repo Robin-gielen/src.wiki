@@ -1,4 +1,4 @@
-# Description
+### Description
  Application de gestion de voitures d’une société de location.
 On utilisera une base de données pour stocker l’intégralité des voitures disponibles ainsi que les infos les concernant.
 •	Un client pourra créer un compte et s’identifier. 
