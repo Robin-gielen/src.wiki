@@ -34,3 +34,6 @@ On utilisera une base de données pour stocker l’intégralité des voitures di
 
 
 https://github.com/Robin-gielen/src.git
+
+Deuxième délivrable : 
+1 classe par personne -> Récupérable sur le campus
