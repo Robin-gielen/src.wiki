@@ -16,6 +16,6 @@ On utilisera une base de données pour stocker l’intégralité des voitures di
 * Un admin aura également accès à l’état des paiements.
 * Un admin pourra rajouter des voitures au stock et modifier le statut de location d’une voiture.
 
-###3.MVC
+### 3.MVC
 * Possibilité de faire les 2 interfaces demandées.
 * Les voitures seront catégorisées selon leurs modèles. Par exemple Berline, 4x4, camionnette.  
