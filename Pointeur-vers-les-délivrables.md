@@ -1,10 +1,13 @@
-Premier délivrable : 
+# Premier délivrable : 
+***
+
 
 Projet Java 
 Composition :
 Robin Gielen
 Tanguy Alexandre
 Fabian Descampe
+
 
 Description
  Application de gestion de voitures d’une société de location.
@@ -35,5 +38,8 @@ On utilisera une base de données pour stocker l’intégralité des voitures di
 
 https://github.com/Robin-gielen/src.git
 
-Deuxième délivrable : 
+# Deuxième délivrable : 
+Diagramme UML initial disponible sur le wiki du github
+
+# Troisième délivrable :
 1 classe par personne -> Récupérable sur le campus
